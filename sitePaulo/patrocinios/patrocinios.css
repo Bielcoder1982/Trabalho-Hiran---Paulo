@@ -1,0 +1,170 @@
+/* ---------- Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- Cores ---------- */
+:root {
+  --azul: #0f5ea3;
+  --cinza: #f2f2f4;
+  --cinza-escuro: #cfcfcf;
+  --branco: #ffffff;
+}
+
+/* ---------- Corpo ---------- */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--cinza);
+  color: #000;
+}
+
+/* ---------- Cabeçalho ---------- */
+header {
+  background-color: var(--azul);
+  color: var(--branco);
+  padding: 14px 0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  color: var(--branco);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-btn {
+  background-color: var(--branco);
+  color: var(--azul);
+  border: none;
+  border-radius: 10px;
+  padding: 6px 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ---------- Título ---------- */
+.titulo {
+  background-color: var(--branco);
+  padding: 15px 40px;
+  font-weight: bold;
+  color: var(--azul);
+  font-size: 1.2rem;
+}
+
+/* ---------- Filtros ---------- */
+.filtros {
+  background-color: var(--cinza-escuro);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+}
+
+.filtros input {
+  width: 200px;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+.ordenar select {
+  padding: 6px;
+  border-radius: 3px;
+  border: 1px solid #ccc;
+}
+
+/* ---------- Tabela ---------- */
+.tabela {
+  margin: 0 40px 40px 40px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.linha-titulo {
+  background-color: var(--cinza-escuro);
+  text-align: left;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+th, td {
+  padding: 10px;
+}
+
+tr.cinza {
+  background-color: #dddddd;
+}
+
+tr:not(.linha-titulo):hover {
+  background-color: #d0e6ff;
+}
+
+/* ---------- Ícones ---------- */
+.acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.acoes button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.acoes img {
+  width: 22px;
+  height: 22px;
+}
+
+.view img {
+  filter: invert(39%) sepia(100%) saturate(200%) hue-rotate(90deg);
+}
+
+/* ---------- Linha Azul ---------- */
+.linha {
+  width: 100%;
+  height: 8px;
+  background-color: var(--azul);
+}
+
+/* ---------- Rodapé ---------- */
+footer {
+  background-color: var(--cinza);
+  color: var(--azul);
+  text-align: center;
+  padding: 10px 0;
+  font-size: 0.9rem;
+}
